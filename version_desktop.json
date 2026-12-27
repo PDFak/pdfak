@@ -1,0 +1,14 @@
+{
+  "latestVersion": "1.1.3",
+  "latestBuild": 5,
+  "minSupportedBuild": 1,
+  "apkUrl": "https://github.com/PDFak/pdfak/raw/main/downloads/PDFak-Windows-x64.zip",
+  "changelog": [
+    "إصدار سطح المكتب الأول لنظام Windows (Portable x64) متجاوب مع كل مقاسات الشاشات من Split-Screen لـ 4K",
+    "شريط جانبي للمكتبة + مساحات الركن الهادي + إضافة مجلدات مخصصة للمكتبة",
+    "تقسيم الشاشة جوا القارئ (Split View) بملفين PDF بكامل أدوات الهايلايت والرسم والبحث والتصدير",
+    "عرض صفحتين جنب بعض (كتاب) + لوحة ملخص التعديلات وتصديرها كملف نصي",
+    "حفظ التابات تلقائياً (Session Restore) + فتح ملفات ويندوز في نفس النافذة (Single-Instance)",
+    "أدوات وتحويل PDF أوفلاين: صور ← PDF، دمج ملفات PDF، واستخراج صفحات"
+  ]
+}
