@@ -3,13 +3,16 @@
   "latestBuild": 6,
   "minSupportedBuild": 1,
   "apkUrl": "https://github.com/PDFak/pdfak/releases/download/desktop-v1.1.4/PDFak-Setup-x64.exe",
+  "windowsUrl": "https://github.com/PDFak/pdfak/releases/download/desktop-v1.1.4/PDFak-Setup-x64.exe",
   "zipUrl": "https://github.com/PDFak/pdfak/releases/download/desktop-v1.1.4/PDFak-Windows-x64.zip",
+  "linuxUrl": "https://github.com/PDFak/pdfak/releases/download/linux-v1.1.4/PDFak-Linux-x64.AppImage",
+  "linuxDebUrl": "https://github.com/PDFak/pdfak/releases/download/linux-v1.1.4/PDFak-Linux-x64.deb",
   "changelog": [
+    "دعم كامل لنظام Linux (نسخة .deb لـ Ubuntu/Debian/Mint ونسخة .AppImage لكل التوزيعات) مع تعيين كقارئ افتراضي بضغطة واحدة",
     "مثبّت رسمي لنظام Windows (PDFak-Setup-x64.exe) بدون صلاحيات Admin بجانب النسخة المحمولة (ZIP)",
-    "تسجيل تلقائي في قائمة Open With + زرار توجيل لتعيين بدفك كقارئ PDF افتراضي على Windows بضغطة واحدة",
+    "تسجيل تلقائي في قائمة Open With + زرار توجيل لتعيين بدفك كقارئ PDF افتراضي",
     "عرض معاينة أول صفحة من كل PDF مع لوجو بدفك في الكورنر داخل Windows Explorer تلقائياً",
     "هايلايت سريع بضغطتين على أي كلمة أثناء القراءة بدون فتح وضع التعديل (في القارئ الرئيسي والتقسيم)",
-    "تحسين شاشة اختيار الشريك للكمبيوتر + صندوق سحب وإفلات (Drag & Drop) في المكتبة الفاضية",
     "تنبيهات التحديثات التلقائية واليدوية جوا التطبيق مرتبطة بـ GitHub مع قراءة رقم الإصدار تلقائياً"
   ]
 }

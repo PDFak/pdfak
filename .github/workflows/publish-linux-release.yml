@@ -1,0 +1,43 @@
+name: Publish Linux Release
+
+on:
+  push:
+    tags:
+      - 'linux-v*'
+
+permissions:
+  contents: write
+
+jobs:
+  publish-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Create Linux GitHub Release and upload Linux assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          VER="${TAG#linux-}"
+          printf '%s\n' \
+            "## بدفك للينكس — PDFak Desktop ${VER} (Linux x64)" \
+            "" \
+            "- **\`PDFak-Linux-x64.deb\`** *(لـ Ubuntu / Debian / Linux Mint)*: تثبيت مباشر مع الأيقونة وقائمة **Open With**." \
+            "- **\`PDFak-Linux-x64.AppImage\`** *(لكل توزيعات لينكس: Fedora / Arch / Ubuntu / Mint)*: نسخة محمولة بدون تثبيت." \
+            > linux_release_notes.md
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" \
+              downloads/PDFak-Linux-x64.deb \
+              downloads/PDFak-Linux-x64.AppImage \
+              --clobber
+          else
+            gh release create "$TAG" \
+              downloads/PDFak-Linux-x64.deb \
+              downloads/PDFak-Linux-x64.AppImage \
+              --title "بدفك للينكس — PDFak Desktop Linux ${VER}" \
+              --notes-file linux_release_notes.md \
+              --latest=false
+          fi
