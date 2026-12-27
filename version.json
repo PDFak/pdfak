@@ -1,11 +1,11 @@
 {
-  "latestVersion": "1.1.2",
-  "latestBuild": 4,
+  "latestVersion": "1.1.3",
+  "latestBuild": 2005,
   "minSupportedBuild": 1,
   "apkUrl": "https://github.com/PDFak/pdfak/releases/latest",
   "changelog": [
-    "إصلاح نهائي لسكان الورق بالكاميرا باستخدام FlutterFragmentActivity و ActivityResultLauncher",
-    "فتح الكاميرا العادية تلقائياً كبديل أوفلاين لو ML Kit مش متاح أو قفل فوراً",
-    "تحسين توافق حفظ الصور مع أجهزة Xiaomi و Samsung و Oppo"
+    "عرض رقم الإصدار الحقيقي في الإعدادات مع إمكانية الضغط للبحث اليدوي عن التحديثات",
+    "إصلاح حساب رقم الإصدار في التحديث التلقائي لكل أنواع المعالجات (arm64 / armeabi-v7a / x86_64)",
+    "إصلاح سكان الورق بالكاميرا + تحويل تلقائي للكاميرا العادية لو ML Kit مش متاح"
   ]
 }
