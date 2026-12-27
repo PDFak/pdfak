@@ -6,7 +6,7 @@
 
 **قارئ ومُعدّل PDF مصري دم خفيف، أوفلاين 100%، ومن غير إعلانات**
 
-[![Version](https://img.shields.io/badge/version-v1.1.0-4E7A5B?style=for-the-badge)](https://github.com/PDFak/pdfak/releases/latest)
+[![Version](https://img.shields.io/badge/version-v1.1.1-4E7A5B?style=for-the-badge)](https://github.com/PDFak/pdfak/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/PDFak/pdfak/total?style=for-the-badge&color=2E6F95&label=Downloads)](https://github.com/PDFak/pdfak/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/PDFak/pdfak/releases/latest)
 [![Offline](https://img.shields.io/badge/100%25-Offline-D9A441?style=for-the-badge)](#أبرز-المميزات)
@@ -16,15 +16,15 @@
 
 ---
 
-## التحميل المباشر — v1.1.0
+## التحميل المباشر — v1.1.1
 
 تقدر تحمل أحدث إصدار دايماً مباشرة من الجدول ده حسب نوع جهازك:
 
 | نوع الجهاز | الملف | الحجم |
 | :--- | :--- | :---: |
-| **Android 64-bit** *(موصى به — أغلب الموبايلات الحديثة)* | [`PDFak-arm64-v8a.apk`](https://github.com/PDFak/pdfak/releases/latest/download/PDFak-arm64-v8a.apk) | 27.2 MB |
-| **Android 32-bit** *(للموبايلات الأقدم)* | [`PDFak-armeabi-v7a.apk`](https://github.com/PDFak/pdfak/releases/latest/download/PDFak-armeabi-v7a.apk) | 22.8 MB |
-| **x86_64** *(للمحاكيات وأجهزة x86)* | [`PDFak-x86_64.apk`](https://github.com/PDFak/pdfak/releases/latest/download/PDFak-x86_64.apk) | 28.9 MB |
+| **Android 64-bit** *(موصى به — أغلب الموبايلات الحديثة)* | [`PDFak-arm64-v8a.apk`](https://github.com/PDFak/pdfak/releases/latest/download/PDFak-arm64-v8a.apk) | 27.5 MB |
+| **Android 32-bit** *(للموبايلات الأقدم)* | [`PDFak-armeabi-v7a.apk`](https://github.com/PDFak/pdfak/releases/latest/download/PDFak-armeabi-v7a.apk) | 23.0 MB |
+| **x86_64** *(للمحاكيات وأجهزة x86)* | [`PDFak-x86_64.apk`](https://github.com/PDFak/pdfak/releases/latest/download/PDFak-x86_64.apk) | 29.2 MB |
 
 > **طريقة التثبيت والتحديث:**
 > - نزّل ملف الـ APK المناسب لجهازك، وفعّل خيار **"التثبيت من مصادر غير معروفة"** أول مرة بس.
