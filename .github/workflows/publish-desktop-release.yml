@@ -1,0 +1,50 @@
+name: Publish Desktop Release
+
+on:
+  push:
+    tags:
+      - 'desktop-v*'
+
+permissions:
+  contents: write
+
+jobs:
+  publish-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Create Desktop GitHub Release and upload Windows assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          VER="${TAG#desktop-}"
+          printf '%s\n' \
+            "## بدفك للكمبيوتر — PDFak Desktop ${VER} (Windows 64-bit)" \
+            "" \
+            "- **\`PDFak-Setup-x64.exe\`** *(موصى به)*: مثبّت رسمي بدون صلاحيات Admin — يضيف اختصار على سطح المكتب وقائمة ابدأ، ويسجّل **Open With** ومعاينة أول صفحة للـ PDF تلقائياً." \
+            "- **\`PDFak-Windows-x64.zip\`**: نسخة محمولة (Portable) — فك الضغط وشغّل \`pdfak.exe\` مباشرة." \
+            "" \
+            "### أبرز ما في الإصدار:" \
+            "- تسجيل تلقائي في قائمة **Open With** + زرار توجيل لتعيين بدفك كقارئ PDF افتراضي على Windows بضغطة واحدة" \
+            "- عرض معاينة أول صفحة من كل PDF مع لوجو بدفك في الكورنر داخل Windows Explorer تلقائياً" \
+            "- هايلايت سريع بضغطتين على أي كلمة أثناء القراءة بدون فتح وضع التعديل (في القارئ الرئيسي والتقسيم)" \
+            "- تحسين شاشة اختيار الشريك للكمبيوتر + صندوق سحب وإفلات (Drag & Drop) في المكتبة الفاضية" \
+            "- تنبيهات التحديثات التلقائية واليدوية مرتبطة بـ GitHub مع قراءة رقم الإصدار تلقائياً" \
+            > release_notes.md
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" \
+              downloads/PDFak-Setup-x64.exe \
+              downloads/PDFak-Windows-x64.zip \
+              --clobber
+          else
+            gh release create "$TAG" \
+              downloads/PDFak-Setup-x64.exe \
+              downloads/PDFak-Windows-x64.zip \
+              --title "بدفك للكمبيوتر — PDFak Desktop ${VER}" \
+              --notes-file release_notes.md \
+              --latest=false
+          fi

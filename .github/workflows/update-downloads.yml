@@ -17,43 +17,72 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Compute total downloads and generate SVG badge
+      - name: Compute Android & Windows downloads and generate SVG badges
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          TOTAL=$(curl -sf -H "Authorization: Bearer $GH_TOKEN" \
+          RELEASES_JSON=$(curl -sf -H "Authorization: Bearer $GH_TOKEN" \
             -H "Accept: application/vnd.github+json" \
-            "https://api.github.com/repos/${{ github.repository }}/releases?per_page=100" \
-            | jq '[.[] | .assets[].download_count] | add // 0')
+            "https://api.github.com/repos/${{ github.repository }}/releases?per_page=100")
 
-          echo "Total downloads across all releases: $TOTAL"
-          LEN=${#TOTAL}
-          VAL_W=$(( 24 + LEN * 10 ))
-          TOTAL_W=$(( 92 + VAL_W ))
-          VAL_X=$(( 92 + VAL_W / 2 ))
+          ANDROID_TOTAL=$(echo "$RELEASES_JSON" \
+            | jq '[.[] | .assets[] | select(.name | test("\\.apk$"; "i")) | .download_count] | add // 0')
+
+          WINDOWS_TOTAL=$(echo "$RELEASES_JSON" \
+            | jq '[.[] | .assets[] | select(.name | test("\\.(exe|zip)$"; "i")) | .download_count] | add // 0')
+
+          echo "Android downloads: $ANDROID_TOTAL"
+          echo "Windows downloads: $WINDOWS_TOTAL"
+
+          # 1. Android / Main Downloads Badge
+          A_LEN=${#ANDROID_TOTAL}
+          A_VAL_W=$(( 24 + A_LEN * 10 ))
+          A_TOTAL_W=$(( 92 + A_VAL_W ))
+          A_VAL_X=$(( 92 + A_VAL_W / 2 ))
 
           cat <<EOF > assets/downloads-badge.svg
-          <svg xmlns="http://www.w3.org/2000/svg" width="${TOTAL_W}" height="28" role="img" aria-label="DOWNLOADS: ${TOTAL}">
-            <title>DOWNLOADS: ${TOTAL}</title>
+          <svg xmlns="http://www.w3.org/2000/svg" width="${A_TOTAL_W}" height="28" role="img" aria-label="DOWNLOADS: ${ANDROID_TOTAL}">
+            <title>DOWNLOADS: ${ANDROID_TOTAL}</title>
             <g shape-rendering="crispEdges">
               <rect width="92" height="28" fill="#555555"/>
-              <rect x="92" width="${VAL_W}" height="28" fill="#2E6F95"/>
+              <rect x="92" width="${A_VAL_W}" height="28" fill="#2E6F95"/>
             </g>
             <g fill="#ffffff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="10">
               <text x="46" y="17.5" letter-spacing="0.6">DOWNLOADS</text>
-              <text x="${VAL_X}" y="17.5" font-weight="bold" font-size="11">${TOTAL}</text>
+              <text x="${A_VAL_X}" y="17.5" font-weight="bold" font-size="11">${ANDROID_TOTAL}</text>
             </g>
           </svg>
           EOF
 
-      - name: Commit updated badge if changed
+          # 2. Dedicated Windows Downloads Badge
+          W_LEN=${#WINDOWS_TOTAL}
+          W_VAL_W=$(( 24 + W_LEN * 10 ))
+          W_LBL_W=120
+          W_TOTAL_W=$(( W_LBL_W + W_VAL_W ))
+          W_VAL_X=$(( W_LBL_W + W_VAL_W / 2 ))
+
+          cat <<EOF > assets/windows-downloads-badge.svg
+          <svg xmlns="http://www.w3.org/2000/svg" width="${W_TOTAL_W}" height="28" role="img" aria-label="WIN DOWNLOADS: ${WINDOWS_TOTAL}">
+            <title>WIN DOWNLOADS: ${WINDOWS_TOTAL}</title>
+            <g shape-rendering="crispEdges">
+              <rect width="${W_LBL_W}" height="28" fill="#555555"/>
+              <rect x="${W_LBL_W}" width="${W_VAL_W}" height="28" fill="#0078D6"/>
+            </g>
+            <g fill="#ffffff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="10">
+              <text x="60" y="17.5" letter-spacing="0.6">WIN DOWNLOADS</text>
+              <text x="${W_VAL_X}" y="17.5" font-weight="bold" font-size="11">${WINDOWS_TOTAL}</text>
+            </g>
+          </svg>
+          EOF
+
+      - name: Commit updated badges if changed
         run: |
-          if git diff --quiet assets/downloads-badge.svg; then
-            echo "Badge unchanged."
+          if git diff --quiet assets/downloads-badge.svg assets/windows-downloads-badge.svg; then
+            echo "Badges unchanged."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/downloads-badge.svg
-          git commit -m "chore: update total downloads badge [skip ci]"
+          git add assets/downloads-badge.svg assets/windows-downloads-badge.svg
+          git commit -m "chore: update download counters [skip ci]"
           git push

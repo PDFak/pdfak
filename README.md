@@ -9,7 +9,8 @@
 [![Version](https://img.shields.io/badge/version-v1.1.3-4E7A5B?style=for-the-badge)](https://github.com/PDFak/pdfak/releases/latest)
 [![Downloads](assets/downloads-badge.svg)](https://github.com/PDFak/pdfak/releases/latest)
 [![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/PDFak/pdfak/releases/latest)
-[![Windows](assets/windows-badge.svg)](https://github.com/PDFak/pdfak/raw/main/downloads/PDFak-Windows-x64.zip)
+[![Windows](assets/windows-badge.svg)](https://github.com/PDFak/pdfak/releases/tag/desktop-v1.1.4)
+[![Windows Downloads](assets/windows-downloads-badge.svg)](https://github.com/PDFak/pdfak/releases/tag/desktop-v1.1.4)
 [![Offline](https://img.shields.io/badge/100%25-Offline-D9A441?style=for-the-badge)](#أبرز-المميزات)
 [![No Ads](https://img.shields.io/badge/Ads-Zero-C45A4A?style=for-the-badge)](#أبرز-المميزات)
 
@@ -23,13 +24,15 @@
 
 | نوع الجهاز | الملف | الحجم |
 | :--- | :--- | :---: |
-| **Windows 64-bit (`v1.1.4`)** *(للكمبيوتر واللابتوب — نسخة Portable بدون تثبيت)* | [`PDFak-Windows-x64.zip`](https://github.com/PDFak/pdfak/raw/main/downloads/PDFak-Windows-x64.zip) | 17.6 MB |
+| **Windows 64-bit (`v1.1.4` — مثبّت موصى به)** *(تثبيت سهل بضغطة واحدة بدون Admin)* | [`PDFak-Setup-x64.exe`](https://github.com/PDFak/pdfak/releases/download/desktop-v1.1.4/PDFak-Setup-x64.exe) | 14.9 MB |
+| **Windows 64-bit (`v1.1.4` — نسخة محمولة Portable)** *(بدون تثبيت — فك الضغط وشغّل)* | [`PDFak-Windows-x64.zip`](https://github.com/PDFak/pdfak/releases/download/desktop-v1.1.4/PDFak-Windows-x64.zip) | 17.6 MB |
 | **Android 64-bit** *(موصى به — أغلب الموبايلات الحديثة)* | [`PDFak-arm64-v8a.apk`](https://github.com/PDFak/pdfak/releases/latest/download/PDFak-arm64-v8a.apk) | 27.5 MB |
 | **Android 32-bit** *(للموبايلات الأقدم)* | [`PDFak-armeabi-v7a.apk`](https://github.com/PDFak/pdfak/releases/latest/download/PDFak-armeabi-v7a.apk) | 23.0 MB |
 | **Android x86_64** *(للمحاكيات وأجهزة x86)* | [`PDFak-x86_64.apk`](https://github.com/PDFak/pdfak/releases/latest/download/PDFak-x86_64.apk) | 29.2 MB |
 
 > **طريقة التثبيت والتشغيل:**
-> - **على الكمبيوتر (Windows):** حمّل `PDFak-Windows-x64.zip`، فك الضغط في أي مكان، وشغّل **`pdfak.exe`** مباشرة (بدون تثبيت — ويحفظ تاباتك وملاحظاتك تلقائياً).
+> - **على الكمبيوتر (Windows — مثبّت `.exe`):** حمّل **`PDFak-Setup-x64.exe`** وشغّله — هيثبّت بدفك تلقائياً بدون صلاحيات Admin ويضيف اختصار على سطح المكتب ويسجّل **Open With** ومعاينة أول صفحة للـ PDF.
+> - **على الكمبيوتر (Windows — نسخة Portable `.zip`):** حمّل `PDFak-Windows-x64.zip`، فك الضغط في أي مكان، وشغّل **`pdfak.exe`** مباشرة.
 > - **على الموبايل (Android):** نزّل ملف الـ APK المناسب لجهازك، وفعّل خيار **"التثبيت من مصادر غير معروفة"** أول مرة بس.
 > - لو عندك نسخة قديمة على الموبايل، تثبيت النسخة الجديدة فوقها بيحتفظ بكل ملاحظاتك، مساحات المواد، والمفضلة من غير ما يضيع أي حاجة.
 
