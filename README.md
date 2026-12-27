@@ -23,7 +23,7 @@
 
 | نوع الجهاز | الملف | الحجم |
 | :--- | :--- | :---: |
-| **Windows 64-bit** *(للكمبيوتر واللابتوب — نسخة Portable بدون تثبيت)* | [`PDFak-Windows-x64.zip`](https://github.com/PDFak/pdfak/raw/main/downloads/PDFak-Windows-x64.zip) | 17.6 MB |
+| **Windows 64-bit (`v1.1.4`)** *(للكمبيوتر واللابتوب — نسخة Portable بدون تثبيت)* | [`PDFak-Windows-x64.zip`](https://github.com/PDFak/pdfak/raw/main/downloads/PDFak-Windows-x64.zip) | 17.6 MB |
 | **Android 64-bit** *(موصى به — أغلب الموبايلات الحديثة)* | [`PDFak-arm64-v8a.apk`](https://github.com/PDFak/pdfak/releases/latest/download/PDFak-arm64-v8a.apk) | 27.5 MB |
 | **Android 32-bit** *(للموبايلات الأقدم)* | [`PDFak-armeabi-v7a.apk`](https://github.com/PDFak/pdfak/releases/latest/download/PDFak-armeabi-v7a.apk) | 23.0 MB |
 | **Android x86_64** *(للمحاكيات وأجهزة x86)* | [`PDFak-x86_64.apk`](https://github.com/PDFak/pdfak/releases/latest/download/PDFak-x86_64.apk) | 29.2 MB |
