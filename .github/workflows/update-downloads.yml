@@ -1,0 +1,59 @@
+name: Update Downloads Badge
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  release:
+    types: [published, edited, deleted]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-badge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Compute total downloads and generate SVG badge
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TOTAL=$(curl -sf -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/releases?per_page=100" \
+            | jq '[.[] | .assets[].download_count] | add // 0')
+
+          echo "Total downloads across all releases: $TOTAL"
+          LEN=${#TOTAL}
+          VAL_W=$(( 24 + LEN * 10 ))
+          TOTAL_W=$(( 92 + VAL_W ))
+          VAL_X=$(( 92 + VAL_W / 2 ))
+
+          cat <<EOF > assets/downloads-badge.svg
+          <svg xmlns="http://www.w3.org/2000/svg" width="${TOTAL_W}" height="28" role="img" aria-label="DOWNLOADS: ${TOTAL}">
+            <title>DOWNLOADS: ${TOTAL}</title>
+            <g shape-rendering="crispEdges">
+              <rect width="92" height="28" fill="#555555"/>
+              <rect x="92" width="${VAL_W}" height="28" fill="#2E6F95"/>
+            </g>
+            <g fill="#ffffff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="10">
+              <text x="46" y="17.5" letter-spacing="0.6">DOWNLOADS</text>
+              <text x="${VAL_X}" y="17.5" font-weight="bold" font-size="11">${TOTAL}</text>
+            </g>
+          </svg>
+          EOF
+
+      - name: Commit updated badge if changed
+        run: |
+          if git diff --quiet assets/downloads-badge.svg; then
+            echo "Badge unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/downloads-badge.svg
+          git commit -m "chore: update total downloads badge [skip ci]"
+          git push
