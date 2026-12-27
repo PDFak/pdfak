@@ -9,7 +9,7 @@
 [![Version](https://img.shields.io/badge/version-v1.1.3-4E7A5B?style=for-the-badge)](https://github.com/PDFak/pdfak/releases/latest)
 [![Downloads](assets/downloads-badge.svg)](https://github.com/PDFak/pdfak/releases/latest)
 [![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/PDFak/pdfak/releases/latest)
-[![Windows](https://img.shields.io/badge/Windows%20x64-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/PDFak/pdfak/releases/latest)
+[![Windows](assets/windows-badge.svg)](https://github.com/PDFak/pdfak/raw/main/downloads/PDFak-Windows-x64.zip)
 [![Offline](https://img.shields.io/badge/100%25-Offline-D9A441?style=for-the-badge)](#أبرز-المميزات)
 [![No Ads](https://img.shields.io/badge/Ads-Zero-C45A4A?style=for-the-badge)](#أبرز-المميزات)
 
