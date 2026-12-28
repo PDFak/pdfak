@@ -11,6 +11,8 @@
 [![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/PDFak/pdfak/releases/latest)
 [![Windows](assets/windows-badge.svg)](https://github.com/PDFak/pdfak/releases/tag/desktop-v1.1.4)
 [![Windows Downloads](assets/windows-downloads-badge.svg)](https://github.com/PDFak/pdfak/releases/tag/desktop-v1.1.4)
+[![Linux](assets/linux-badge.svg)](https://github.com/PDFak/pdfak/releases/tag/linux-v1.1.4)
+[![Linux Downloads](assets/linux-downloads-badge.svg)](https://github.com/PDFak/pdfak/releases/tag/linux-v1.1.4)
 [![Offline](https://img.shields.io/badge/100%25-Offline-D9A441?style=for-the-badge)](#أبرز-المميزات)
 [![No Ads](https://img.shields.io/badge/Ads-Zero-C45A4A?style=for-the-badge)](#أبرز-المميزات)
 
@@ -26,6 +28,8 @@
 | :--- | :--- | :---: |
 | **Windows 64-bit (`v1.1.4` — مثبّت موصى به)** *(تثبيت سهل بضغطة واحدة بدون Admin)* | [`PDFak-Setup-x64.exe`](https://github.com/PDFak/pdfak/releases/download/desktop-v1.1.4/PDFak-Setup-x64.exe) | 14.9 MB |
 | **Windows 64-bit (`v1.1.4` — نسخة محمولة Portable)** *(بدون تثبيت — فك الضغط وشغّل)* | [`PDFak-Windows-x64.zip`](https://github.com/PDFak/pdfak/releases/download/desktop-v1.1.4/PDFak-Windows-x64.zip) | 17.6 MB |
+| **Linux 64-bit (`v1.1.4` — حزمة `.deb`)** *(لـ Ubuntu / Debian / Linux Mint)* | [`PDFak-Linux-x64.deb`](https://github.com/PDFak/pdfak/releases/download/linux-v1.1.4/PDFak-Linux-x64.deb) | 12.7 MB |
+| **Linux 64-bit (`v1.1.4` — نسخة `.AppImage`)** *(لكل توزيعات لينكس: Fedora / Arch / Ubuntu بدون تثبيت)* | [`PDFak-Linux-x64.AppImage`](https://github.com/PDFak/pdfak/releases/download/linux-v1.1.4/PDFak-Linux-x64.AppImage) | 15.1 MB |
 | **Android 64-bit** *(موصى به — أغلب الموبايلات الحديثة)* | [`PDFak-arm64-v8a.apk`](https://github.com/PDFak/pdfak/releases/latest/download/PDFak-arm64-v8a.apk) | 27.5 MB |
 | **Android 32-bit** *(للموبايلات الأقدم)* | [`PDFak-armeabi-v7a.apk`](https://github.com/PDFak/pdfak/releases/latest/download/PDFak-armeabi-v7a.apk) | 23.0 MB |
 | **Android x86_64** *(للمحاكيات وأجهزة x86)* | [`PDFak-x86_64.apk`](https://github.com/PDFak/pdfak/releases/latest/download/PDFak-x86_64.apk) | 29.2 MB |
@@ -33,6 +37,7 @@
 > **طريقة التثبيت والتشغيل:**
 > - **على الكمبيوتر (Windows — مثبّت `.exe`):** حمّل **`PDFak-Setup-x64.exe`** وشغّله — هيثبّت بدفك تلقائياً بدون صلاحيات Admin ويضيف اختصار على سطح المكتب ويسجّل **Open With** ومعاينة أول صفحة للـ PDF.
 > - **على الكمبيوتر (Windows — نسخة Portable `.zip`):** حمّل `PDFak-Windows-x64.zip`، فك الضغط في أي مكان، وشغّل **`pdfak.exe`** مباشرة.
+> - **على لينكس (Linux — `.deb` أو `.AppImage`):** على Ubuntu/Debian/Mint ثبّت بـ `sudo apt install ./PDFak-Linux-x64.deb`، وعلى أي توزيعة تانية شغّل الـ AppImage مباشرة (`chmod +x PDFak-Linux-x64.AppImage && ./PDFak-Linux-x64.AppImage`).
 > - **على الموبايل (Android):** نزّل ملف الـ APK المناسب لجهازك، وفعّل خيار **"التثبيت من مصادر غير معروفة"** أول مرة بس.
 > - لو عندك نسخة قديمة على الموبايل، تثبيت النسخة الجديدة فوقها بيحتفظ بكل ملاحظاتك، مساحات المواد، والمفضلة من غير ما يضيع أي حاجة.
 
@@ -42,7 +47,7 @@
 
 - **تابات متعددة بتبديل فوري + حفظ الجلسة:** افتح أكتر من PDF في نفس الوقت وتنقّل بينهم لحظياً، وعلى الديسكتوب التابات المفتوحة وصفحاتها بتتحفظ تلقائياً لما تقفل وترجع تفتح.
 - **هايلايت مباشر + أدوات رسم وملاحظات:** حدّد النص واعمله هايلايت أو نسخ مباشرة، واشخبط بالقلم أو الهايلايتر أو المسّاحة وضيف ملاحظات نصية مع `Undo / Redo` وتصدير النسخة المعدّلة (الملف بالكامل أو الصفحات المعدّلة فقط، وبجودة عالية أو حجم أخف).
-- **مميزات خاصة للكمبيوتر (Windows Desktop):** شريط جانبي للمكتبة، **تقسيم الشاشة جوا القارئ (Split View)** بملفين PDF بكامل الأدوات، **عرض صفحتين جنب بعض (Book View)**، **لوحة ملخص التعديلات** وتصديرها كملف نصي `.txt`، سحب وإفلات (`Drag & Drop`)، قائمة كليك يمين، واختصارات الكيبورد.
+- **مميزات خاصة للكمبيوتر (Windows & Linux Desktop):** شريط جانبي للمكتبة، **تقسيم الشاشة جوا القارئ (Split View)** بملفين PDF بكامل الأدوات، **عرض صفحتين جنب بعض (Book View)**، **لوحة ملخص التعديلات** وتصديرها كملف نصي `.txt`، سحب وإفلات (`Drag & Drop`)، قائمة كليك يمين، واختصارات الكيبورد.
 - **تحويل وأدوات PDF أوفلاين 100%:** على الموبايل سكان ورق بالكاميرا + صور ← PDF، وعلى الكمبيوتر **صور ← PDF** + **دمج ملفات PDF** + **استخراج صفحات محددة** بالكامل من غير نت.
 - **تحكم مريح في القراءة:** أوضاع قراءة مريحة (**لايت / دارك / سيبيا / ليلي**)، وتقليب رأسي أو أفقي (`LTR / RTL`)، وزوم متجاوب على كل المقاسات.
 - **مكتبة منظّمة بدون زحمة:** مساحات **الركن الهادي** للمواد والكورسات، المفضلة، بحث وترتيب سريع، تغيير اسم ملف الـ PDF، ومشاركة أو فتح مكان الملف.
