@@ -1,18 +1,17 @@
 {
-  "latestVersion": "1.1.4",
-  "latestBuild": 6,
+  "latestVersion": "1.1.5",
+  "latestBuild": 7,
   "minSupportedBuild": 1,
-  "apkUrl": "https://github.com/PDFak/pdfak/releases/download/desktop-v1.1.4/PDFak-Setup-x64.exe",
-  "windowsUrl": "https://github.com/PDFak/pdfak/releases/download/desktop-v1.1.4/PDFak-Setup-x64.exe",
-  "zipUrl": "https://github.com/PDFak/pdfak/releases/download/desktop-v1.1.4/PDFak-Windows-x64.zip",
-  "linuxUrl": "https://github.com/PDFak/pdfak/releases/download/linux-v1.1.4/PDFak-Linux-x64.AppImage",
-  "linuxDebUrl": "https://github.com/PDFak/pdfak/releases/download/linux-v1.1.4/PDFak-Linux-x64.deb",
+  "apkUrl": "https://github.com/PDFak/pdfak/releases/download/desktop-v1.1.5/PDFak-Setup-x64.exe",
+  "windowsUrl": "https://github.com/PDFak/pdfak/releases/download/desktop-v1.1.5/PDFak-Setup-x64.exe",
+  "zipUrl": "https://github.com/PDFak/pdfak/releases/download/desktop-v1.1.5/PDFak-Windows-x64.zip",
+  "linuxUrl": "https://github.com/PDFak/pdfak/releases/download/linux-v1.1.5/PDFak-Linux-x64.AppImage",
+  "linuxDebUrl": "https://github.com/PDFak/pdfak/releases/download/linux-v1.1.5/PDFak-Linux-x64.deb",
   "changelog": [
-    "دعم كامل لنظام Linux (نسخة .deb لـ Ubuntu/Debian/Mint ونسخة .AppImage لكل التوزيعات) مع تعيين كقارئ افتراضي بضغطة واحدة",
-    "مثبّت رسمي لنظام Windows (PDFak-Setup-x64.exe) بدون صلاحيات Admin بجانب النسخة المحمولة (ZIP)",
-    "تسجيل تلقائي في قائمة Open With + زرار توجيل لتعيين بدفك كقارئ PDF افتراضي",
-    "عرض معاينة أول صفحة من كل PDF مع لوجو بدفك في الكورنر داخل Windows Explorer تلقائياً",
-    "هايلايت سريع بضغطتين على أي كلمة أثناء القراءة بدون فتح وضع التعديل (في القارئ الرئيسي والتقسيم)",
-    "تنبيهات التحديثات التلقائية واليدوية جوا التطبيق مرتبطة بـ GitHub مع قراءة رقم الإصدار تلقائياً"
+    "شخصية جديدة «مريم» بـ 4 رسومات مخصصة وكلامها المصري",
+    "ستريك المذاكرة الأوفلاين + 7 ليفلات بألوان الشعلة + 3 فرص ريستور مجانية كل شهر",
+    "الشخصية العائمة جوا القارئ بحجم أكبر وأوضح مع مؤقت Pomodoro عام (إيقاف مؤقت + بريك 5 دقايق + صوت تنبيه)",
+    "تحديث تلقائي مباشر جوا التطبيق (Windows Setup + Linux AppImage / .deb) بشريط تحميل بدون فتح GitHub",
+    "سحب بار التابات بالماوس والتحرك بعجلة الماوس + احتفال آخر صفحة + تحسينات أداء"
   ]
 }
