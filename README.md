@@ -6,13 +6,13 @@
 
 **قارئ ومُعدّل PDF مصري دم خفيف، أوفلاين 100%، ومن غير إعلانات**
 
-[![Version](https://img.shields.io/badge/version-v1.1.3-4E7A5B?style=for-the-badge)](https://github.com/PDFak/pdfak/releases/latest)
+[![Version](https://img.shields.io/badge/version-v1.1.5-4E7A5B?style=for-the-badge)](https://github.com/PDFak/pdfak/releases/latest)
 [![Downloads](assets/downloads-badge.svg)](https://github.com/PDFak/pdfak/releases/latest)
 [![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/PDFak/pdfak/releases/latest)
-[![Windows](assets/windows-badge.svg)](https://github.com/PDFak/pdfak/releases/tag/desktop-v1.1.4)
-[![Windows Downloads](assets/windows-downloads-badge.svg)](https://github.com/PDFak/pdfak/releases/tag/desktop-v1.1.4)
-[![Linux](assets/linux-badge.svg)](https://github.com/PDFak/pdfak/releases/tag/linux-v1.1.4)
-[![Linux Downloads](assets/linux-downloads-badge.svg)](https://github.com/PDFak/pdfak/releases/tag/linux-v1.1.4)
+[![Windows](assets/windows-badge.svg)](https://github.com/PDFak/pdfak/releases/tag/desktop-v1.1.5)
+[![Windows Downloads](assets/windows-downloads-badge.svg)](https://github.com/PDFak/pdfak/releases/tag/desktop-v1.1.5)
+[![Linux](assets/linux-badge.svg)](https://github.com/PDFak/pdfak/releases/tag/linux-v1.1.5)
+[![Linux Downloads](assets/linux-downloads-badge.svg)](https://github.com/PDFak/pdfak/releases/tag/linux-v1.1.5)
 [![Offline](https://img.shields.io/badge/100%25-Offline-D9A441?style=for-the-badge)](#أبرز-المميزات)
 [![No Ads](https://img.shields.io/badge/Ads-Zero-C45A4A?style=for-the-badge)](#أبرز-المميزات)
 
@@ -20,19 +20,19 @@
 
 ---
 
-## التحميل المباشر — v1.1.3
+## التحميل المباشر — v1.1.5
 
 تقدر تحمل أحدث إصدار دايماً مباشرة من الجدول ده حسب نوع جهازك:
 
 | نوع الجهاز | الملف | الحجم |
 | :--- | :--- | :---: |
-| **Windows 64-bit (`v1.1.4` — مثبّت موصى به)** *(تثبيت سهل بضغطة واحدة بدون Admin)* | [`PDFak-Setup-x64.exe`](https://github.com/PDFak/pdfak/releases/download/desktop-v1.1.4/PDFak-Setup-x64.exe) | 14.9 MB |
-| **Windows 64-bit (`v1.1.4` — نسخة محمولة Portable)** *(بدون تثبيت — فك الضغط وشغّل)* | [`PDFak-Windows-x64.zip`](https://github.com/PDFak/pdfak/releases/download/desktop-v1.1.4/PDFak-Windows-x64.zip) | 17.6 MB |
-| **Linux 64-bit (`v1.1.4` — حزمة `.deb`)** *(لـ Ubuntu / Debian / Linux Mint)* | [`PDFak-Linux-x64.deb`](https://github.com/PDFak/pdfak/releases/download/linux-v1.1.4/PDFak-Linux-x64.deb) | 12.7 MB |
-| **Linux 64-bit (`v1.1.4` — نسخة `.AppImage`)** *(لكل توزيعات لينكس: Fedora / Arch / Ubuntu بدون تثبيت)* | [`PDFak-Linux-x64.AppImage`](https://github.com/PDFak/pdfak/releases/download/linux-v1.1.4/PDFak-Linux-x64.AppImage) | 15.1 MB |
-| **Android 64-bit** *(موصى به — أغلب الموبايلات الحديثة)* | [`PDFak-arm64-v8a.apk`](https://github.com/PDFak/pdfak/releases/latest/download/PDFak-arm64-v8a.apk) | 27.5 MB |
-| **Android 32-bit** *(للموبايلات الأقدم)* | [`PDFak-armeabi-v7a.apk`](https://github.com/PDFak/pdfak/releases/latest/download/PDFak-armeabi-v7a.apk) | 23.0 MB |
-| **Android x86_64** *(للمحاكيات وأجهزة x86)* | [`PDFak-x86_64.apk`](https://github.com/PDFak/pdfak/releases/latest/download/PDFak-x86_64.apk) | 29.2 MB |
+| **Windows 64-bit (`v1.1.5` — مثبّت موصى به)** *(تثبيت سهل بضغطة واحدة بدون Admin)* | [`PDFak-Setup-x64.exe`](https://github.com/PDFak/pdfak/releases/download/desktop-v1.1.5/PDFak-Setup-x64.exe) | 15.0 MB |
+| **Windows 64-bit (`v1.1.5` — نسخة محمولة Portable)** *(بدون تثبيت — فك الضغط وشغّل)* | [`PDFak-Windows-x64.zip`](https://github.com/PDFak/pdfak/releases/download/desktop-v1.1.5/PDFak-Windows-x64.zip) | 17.8 MB |
+| **Linux 64-bit (`v1.1.5` — حزمة `.deb`)** *(لـ Ubuntu / Debian / Linux Mint)* | [`PDFak-Linux-x64.deb`](https://github.com/PDFak/pdfak/releases/download/linux-v1.1.5/PDFak-Linux-x64.deb) | ~13 MB |
+| **Linux 64-bit (`v1.1.5` — نسخة `.AppImage`)** *(لكل توزيعات لينكس: Fedora / Arch / Ubuntu بدون تثبيت)* | [`PDFak-Linux-x64.AppImage`](https://github.com/PDFak/pdfak/releases/download/linux-v1.1.5/PDFak-Linux-x64.AppImage) | ~15 MB |
+| **Android 64-bit** *(موصى به — أغلب الموبايلات الحديثة)* | [`PDFak-arm64-v8a.apk`](https://github.com/PDFak/pdfak/releases/latest/download/PDFak-arm64-v8a.apk) | 27.2 MB |
+| **Android 32-bit** *(للموبايلات الأقدم)* | [`PDFak-armeabi-v7a.apk`](https://github.com/PDFak/pdfak/releases/latest/download/PDFak-armeabi-v7a.apk) | 23.1 MB |
+| **Android x86_64** *(للمحاكيات وأجهزة x86)* | [`PDFak-x86_64.apk`](https://github.com/PDFak/pdfak/releases/latest/download/PDFak-x86_64.apk) | 28.8 MB |
 
 > **طريقة التثبيت والتشغيل:**
 > - **على الكمبيوتر (Windows — مثبّت `.exe`):** حمّل **`PDFak-Setup-x64.exe`** وشغّله — هيثبّت بدفك تلقائياً بدون صلاحيات Admin ويضيف اختصار على سطح المكتب ويسجّل **Open With** ومعاينة أول صفحة للـ PDF.
@@ -45,6 +45,7 @@
 
 ## أبرز المميزات
 
+- **ستريك المذاكرة الأوفلاين + الشخصية العائمة + مؤقت بومودورو:** حافظ على حماسك مع ستريك يومي أوفلاين بـ 7 ليفلات بألوان مختلفة و3 فرص ريستور مجانية كل شهر، وشخصية عائمة جوا القارئ تفكّرك وتحتفل معاك ومعاها مؤقت تركيز (25 / 50 دقيقة + إيقاف مؤقت + بريك 5 دقايق) بيفضل شغال حتى لو غيرت الملف.
 - **تابات متعددة بتبديل فوري + حفظ الجلسة:** افتح أكتر من PDF في نفس الوقت وتنقّل بينهم لحظياً، وعلى الديسكتوب التابات المفتوحة وصفحاتها بتتحفظ تلقائياً لما تقفل وترجع تفتح.
 - **هايلايت مباشر + أدوات رسم وملاحظات:** حدّد النص واعمله هايلايت أو نسخ مباشرة، واشخبط بالقلم أو الهايلايتر أو المسّاحة وضيف ملاحظات نصية مع `Undo / Redo` وتصدير النسخة المعدّلة (الملف بالكامل أو الصفحات المعدّلة فقط، وبجودة عالية أو حجم أخف).
 - **مميزات خاصة للكمبيوتر (Windows & Linux Desktop):** شريط جانبي للمكتبة، **تقسيم الشاشة جوا القارئ (Split View)** بملفين PDF بكامل الأدوات، **عرض صفحتين جنب بعض (Book View)**، **لوحة ملخص التعديلات** وتصديرها كملف نصي `.txt`، سحب وإفلات (`Drag & Drop`)، قائمة كليك يمين، واختصارات الكيبورد.
@@ -61,9 +62,9 @@
 
 <div align="center">
 
-| إيهاب | عبده | سعيد |
-| :---: | :---: | :---: |
-| <img src="assets/mascot_hero.webp" width="140" alt="إيهاب" /> | <img src="assets/abdo_hero.webp" width="140" alt="عبده" /> | <img src="assets/saeed_hero.webp" width="140" alt="سعيد" /> |
-| خفيف الظل ومتنمر شوية عشان تفوق وتذاكر | هادي ورايق وبيشجعك تكمل على مهلك | تقيل، سيجما، ودايماً جاي متأخر بس بيخلص |
+| إيهاب | عبده | سعيد | مريم |
+| :---: | :---: | :---: | :---: |
+| <img src="assets/mascot_hero.webp" width="130" alt="إيهاب" /> | <img src="assets/abdo_hero.webp" width="130" alt="عبده" /> | <img src="assets/saeed_hero.webp" width="130" alt="سعيد" /> | <img src="assets/mariam_hero.webp" width="130" alt="مريم" /> |
+| خفيف الظل ومتنمر شوية عشان تفوق وتذاكر | هادي ورايق وبيشجعك تكمل على مهلك | تقيل، سيجما، ودايماً جاي متأخر بس بيخلص | مهندسة برمجة ذكية ولطيفة وبتشجعك تخلص بدري |
 
 </div>
