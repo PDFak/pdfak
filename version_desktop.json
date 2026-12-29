@@ -1,17 +1,17 @@
 {
-  "latestVersion": "1.1.5",
-  "latestBuild": 7,
+  "latestVersion": "1.1.6",
+  "latestBuild": 8,
   "minSupportedBuild": 1,
-  "apkUrl": "https://github.com/PDFak/pdfak/releases/download/desktop-v1.1.5/PDFak-Setup-x64.exe",
-  "windowsUrl": "https://github.com/PDFak/pdfak/releases/download/desktop-v1.1.5/PDFak-Setup-x64.exe",
-  "zipUrl": "https://github.com/PDFak/pdfak/releases/download/desktop-v1.1.5/PDFak-Windows-x64.zip",
-  "linuxUrl": "https://github.com/PDFak/pdfak/releases/download/linux-v1.1.5/PDFak-Linux-x64.AppImage",
-  "linuxDebUrl": "https://github.com/PDFak/pdfak/releases/download/linux-v1.1.5/PDFak-Linux-x64.deb",
+  "apkUrl": "https://github.com/PDFak/pdfak/releases/download/desktop-v1.1.6/PDFak-Setup-x64.exe",
+  "windowsUrl": "https://github.com/PDFak/pdfak/releases/download/desktop-v1.1.6/PDFak-Setup-x64.exe",
+  "zipUrl": "https://github.com/PDFak/pdfak/releases/download/desktop-v1.1.6/PDFak-Windows-x64.zip",
+  "linuxUrl": "https://github.com/PDFak/pdfak/releases/download/linux-v1.1.6/PDFak-Linux-x64.AppImage",
+  "linuxDebUrl": "https://github.com/PDFak/pdfak/releases/download/linux-v1.1.6/PDFak-Linux-x64.deb",
   "changelog": [
-    "شخصية جديدة «مريم» بـ 4 رسومات مخصصة وكلامها المصري",
-    "ستريك المذاكرة الأوفلاين + 7 ليفلات بألوان الشعلة + 3 فرص ريستور مجانية كل شهر",
-    "الشخصية العائمة جوا القارئ بحجم أكبر وأوضح مع مؤقت Pomodoro عام (إيقاف مؤقت + بريك 5 دقايق + صوت تنبيه)",
-    "تحديث تلقائي مباشر جوا التطبيق (Windows Setup + Linux AppImage / .deb) بشريط تحميل بدون فتح GitHub",
-    "سحب بار التابات بالماوس والتحرك بعجلة الماوس + احتفال آخر صفحة + تحسينات أداء"
+    "هايلايتر ذكي يمسك النص تلقائياً في ملفات النص ويرسم حر في ملفات الصور",
+    "ترجمة واضحة في الشريط العلوي + ترجمة الصفحة الحالية أو الـ PDF كله (عربي / إنجليزي)",
+    "تنسيق الملاحظات النصية (عريض / مائل / تحته خط + حجم الخط + محاذاة على مستوى الصفحة)",
+    "تدوير الصفحة أو الملف كله + Undo/Redo من بره وضع التعديل + زر إلغاء تعديلات الجلسة + قفل «الركن الهادي» بكلمة سر",
+    "إصلاح السكرول والزوم ببكرة الماوس والتاتش باد أثناء استخدام أدوات الرسم + سحب فوري للشخصية العائمة + تذكيرات الستريك والتحديثات"
   ]
 }
